@@ -124,8 +124,8 @@ github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55 h1:o4JXh1EVt
 github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55/go.mod h1:OmDBASR4679mdNQnz2pUhc2G8CO2JrUAVFDRBDP/hJE=
 github.com/projectdiscovery/blackrock v0.0.4 h1:xFqk3gqbLDfJuqfpTer+rtwz3q7JLnz/a/A2hbFB8rI=
 github.com/projectdiscovery/blackrock v0.0.4/go.mod h1:ANUtjDfaVrqB453bzToU+YB4cUbvBRpLvEwoWIwlTss=
-github.com/projectdiscovery/goflags v0.2.2 h1:W02PLJ2LedytUT6BPwoAxz/qljPJj3g4eUM6Q7b9gvc=
-github.com/projectdiscovery/goflags v0.2.2/go.mod h1:7nAP1r2Dqgn/rwmOE3EWbZWUCEJKNIhVSBGpuzJAIns=
+github.com/projectdiscovery/goflags v0.2.3 h1:qy86Exd1Ha8ozOfVod1DqDndJk2iMmp0A7cWHpMKyeA=
+github.com/projectdiscovery/goflags v0.2.3/go.mod h1:7nAP1r2Dqgn/rwmOE3EWbZWUCEJKNIhVSBGpuzJAIns=
 github.com/projectdiscovery/gologger v1.1.77 h1:tP8oClqAw8gJfef4JcB33h5j5ip1Ic2fgkjvZ+0t1dU=
 github.com/projectdiscovery/gologger v1.1.77/go.mod h1:BoyPmlBZS01S62cLWXVqy5UI2fQonRwzR5LY97F7HFU=
 github.com/projectdiscovery/machineid v0.0.0-20250715113114-c77eb3567582 h1:eR+0HE//Ciyfwy3HC7fjRyKShSJHYoX2Pv7pPshjK/Q=
