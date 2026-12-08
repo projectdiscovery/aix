@@ -6,9 +6,9 @@ require (
 	github.com/charmbracelet/glamour v1.0.1
 	github.com/logrusorgru/aurora v2.0.3+incompatible
 	github.com/ollama/ollama v0.40.19
-	github.com/projectdiscovery/goflags v0.2.3
-	github.com/projectdiscovery/gologger v1.1.77
-	github.com/projectdiscovery/utils v0.11.17
+	github.com/projectdiscovery/goflags v0.2.4
+	github.com/projectdiscovery/gologger v1.1.78
+	github.com/projectdiscovery/utils v0.12.0
 	github.com/sashabaranov/go-openai v1.44.0
 )
 
@@ -77,8 +77,8 @@ require (
 	golang.org/x/crypto v0.58.0 // indirect
 	golang.org/x/exp v0.0.0-20260112195511-716be5621a96 // indirect
 	golang.org/x/net v0.61.0 // indirect
-	golang.org/x/oauth2 v0.27.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/oauth2 v0.30.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.47.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c // indirect
