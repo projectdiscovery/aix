@@ -6,9 +6,9 @@ require (
 	github.com/charmbracelet/glamour v1.0.1
 	github.com/logrusorgru/aurora v2.0.3+incompatible
 	github.com/ollama/ollama v0.40.21
-	github.com/projectdiscovery/goflags v0.2.4
-	github.com/projectdiscovery/gologger v1.1.78
-	github.com/projectdiscovery/utils v0.12.0
+	github.com/projectdiscovery/goflags v0.2.5
+	github.com/projectdiscovery/gologger v1.1.79
+	github.com/projectdiscovery/utils v0.12.1
 	github.com/sashabaranov/go-openai v1.44.0
 )
 
