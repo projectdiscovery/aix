@@ -5,7 +5,7 @@ go 1.26.11
 require (
 	github.com/charmbracelet/glamour v1.0.1
 	github.com/logrusorgru/aurora v2.0.3+incompatible
-	github.com/ollama/ollama v0.40.21
+	github.com/ollama/ollama v0.40.22
 	github.com/projectdiscovery/goflags v0.2.5
 	github.com/projectdiscovery/gologger v1.1.79
 	github.com/projectdiscovery/utils v0.12.1
