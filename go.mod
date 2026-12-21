@@ -1,11 +1,11 @@
 module github.com/projectdiscovery/aix
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/charmbracelet/glamour v1.0.1
 	github.com/logrusorgru/aurora v2.0.3+incompatible
-	github.com/ollama/ollama v0.40.22
+	github.com/ollama/ollama v0.40.24
 	github.com/projectdiscovery/goflags v0.2.5
 	github.com/projectdiscovery/gologger v1.1.80
 	github.com/projectdiscovery/utils v0.12.2
@@ -74,9 +74,9 @@ require (
 	github.com/yuin/goldmark-emoji v1.0.6 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	github.com/zcalusic/sysinfo v1.0.2 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/exp v0.0.0-20260112195511-716be5621a96 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.30.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
