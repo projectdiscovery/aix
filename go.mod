@@ -7,8 +7,8 @@ require (
 	github.com/logrusorgru/aurora v2.0.3+incompatible
 	github.com/ollama/ollama v0.40.22
 	github.com/projectdiscovery/goflags v0.2.5
-	github.com/projectdiscovery/gologger v1.1.79
-	github.com/projectdiscovery/utils v0.12.1
+	github.com/projectdiscovery/gologger v1.1.80
+	github.com/projectdiscovery/utils v0.12.2
 	github.com/sashabaranov/go-openai v1.44.0
 )
 
