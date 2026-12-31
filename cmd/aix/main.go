@@ -46,8 +46,8 @@ func main() {
 			if err := os.WriteFile(options.Output, []byte(result.JSON()), 0644); err != nil {
 				gologger.Error().Msgf("failed to save output to file %v got %v", options.Output, err)
 			}
-			return
 		}
+		return
 	} else if options.Verbose {
 		aurora := aurora.NewAurora(!options.NoColor)
 		gologger.DefaultLogger.Print().Msgf("[%v] %v", aurora.BrightYellow("Prompt"), result.Prompt)
